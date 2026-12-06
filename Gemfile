@@ -74,7 +74,7 @@ gem "devise", "~> 5.0"
 
 gem "pundit", "~> 2.5"
 
-gem "sidekiq", "~> 8.0"
+gem "sidekiq", "~> 8.1"
 
 gem "prawn", "~> 2.5"
 
